@@ -1,0 +1,19 @@
+# Runtimes & local data
+runtimes/
+dev-config.json
+unpreviewed-files.json
+
+# Dependencies & third-party libraries (cached offline)
+vendor/
+
+# Caches & temporary files
+.cache/
+__pycache__/
+*.pyc
+
+# Local editor/agent configs
+.claude/
+.gemini/
+.agents/
+.vscode/
+.idea/
